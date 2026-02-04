@@ -1,4 +1,37 @@
-## Hi there 👋
+# Hi there
+
+Hi there
+========
+
+## Hi there 
+
+Hi there
+--------
+
+### Hi there
+#### Hi there
+##### Hi there
+###### Hi there
+
+___
+---
+ 
+```
+code
+```
+Unformated text: \
+`Unformated text`
+
+*Hi there* \
+_Hi there_
+
+**Hi there** \
+__Hi there__ 
+
+***Hi there*** \
+___Hi there___ 
+
+> Hi there
 
 <!--
 **pazdanowskyPLAY/pazdanowskyPLAY** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
